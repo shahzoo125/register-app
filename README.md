@@ -79,8 +79,6 @@ The application is deployed behind a Kubernetes LoadBalancer. After deployment, 
 http://<LOADBALANCER_DNS>:8080/webapp/
 ```
 
-Replace the placeholder with the LoadBalancer address created for your environment.
-
 ## Project Documentation
 
 For infrastructure setup, Jenkins configuration, EKS creation, Argo CD setup, pipeline details, and project screenshots, see:
