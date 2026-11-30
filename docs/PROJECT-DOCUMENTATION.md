@@ -65,7 +65,7 @@ The project uses two Jenkins pipelines and a separate GitOps repository.
 
 
 
-The project uses separate EC2 instances for the required DevOps tools
+The project uses separate EC2 instances(t3.medium, t2.small and t3.small) for the required DevOps tools
 and administration tasks.
 
   Component          Purpose
